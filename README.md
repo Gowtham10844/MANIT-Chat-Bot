@@ -82,8 +82,8 @@ my-chatbot/
 
 **1. Clone this repository**
 ```bash
-git clone https://github.com/taanaysharma/my-chatbot-frontend.git
-cd my-chatbot-frontend
+git clone https://github.com/Gowtham10844/MANIT-Chat-Bot.git
+cd MANIT-Chat-Bot
 ```
 
 **2. Install Vercel CLI**
@@ -160,8 +160,8 @@ git push origin main
 
 ## 🙋 Author
 
-**Tanay Sharma**
-- Roll No: 24112011186
+**Saimpu Gowtham**
+- Roll No: 24112011269
 - Branch: CSE
 - College: MANIT, Bhopal
 - GitHub: [@Gowtham10844](https://github.com/Gowtham10844)
